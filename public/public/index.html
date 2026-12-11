@@ -1,0 +1,95 @@
+R
+Rhazisbot
+Polymarket BTC · Live AI analysis
+
+CONNECTING TO POLYMARKET
+Bitcoin Up / Down · Live AI calls
+Separate analysis of the active Polymarket BTC 5-minute and 15-minute Up or Down contracts. Market odds update from Polymarket's public order-book stream; AI calls refresh when meaningful market changes arrive. The chart below plots live implied odds and marks the latest strategy signal.
+These are informational AI opinions, not guaranteed outcomes or automated trades. A BUY UP call means buying the Polymarket Up contract; BUY DOWN means buying the Down contract. WAIT is valid when the edge or data quality is insufficient.
+BTC · 5-minute market
+DISCOVERING
+WAIT
+—
+AI strength · not win probability
+Finding the current Polymarket contract and waiting for live order-book data…
+UP · implied odds
+—
+Bid — · Ask —
+DOWN · implied odds
+—
+Bid — · Ask —
+Live odds history (this window)
+
+UP
+
+DOWN
+
+Signal
+
+BUY entry (best ask)
+—
+Estimated model edge
+—
+Time remaining
+—
+AI updated
+—
+Strategy snapshot
+Action
+—
+Model edge vs ask
+—
+Risk
+—
+Gate note
+Waiting for live books
+	•	Waiting for market feed.
+Market data: waiting
+Open Polymarket market ↗
+BTC · 15-minute market
+DISCOVERING
+WAIT
+—
+AI strength · not win probability
+Finding the current Polymarket contract and waiting for live order-book data…
+UP · implied odds
+—
+Bid — · Ask —
+DOWN · implied odds
+—
+Bid — · Ask —
+Live odds history (this window)
+
+UP
+
+DOWN
+
+Signal
+
+BUY entry (best ask)
+—
+Estimated model edge
+—
+Time remaining
+—
+AI updated
+—
+Strategy snapshot
+Action
+—
+Model edge vs ask
+—
+Risk
+—
+Gate note
+Waiting for live books
+	•	Waiting for market feed.
+Market data: waiting
+Open Polymarket market ↗
+Instant market updates
+Polymarket prices and order-book changes arrive over a persistent WebSocket. The page also polls every 4s as a fallback if the socket stalls.
+Always-on analysis
+The background service stays connected while the hosting service is running, even when this page is closed. A free/sleeping host cannot provide continuous monitoring.
+Cost and safety controls
+AI analysis is event-triggered with a minimum edge/spread check to reduce unnecessary API calls. More frequent AI calls can increase API costs.
+Rhazisbot does not place orders. Polymarket contract prices are implied probabilities for the contract outcomes, not the BTC spot price. AI strength is a subjective model-strength rating, not a calibrated probability of winning. Signals can be delayed by provider/network latency and can be wrong. Confirm each market's rules and resolution source on Polymarket before making any decision.
